@@ -1,0 +1,882 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f2f4f7;
+  color: #222;
+}
+
+/* =========================
+   TOP STRIP
+========================= */
+
+.top-strip {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #dcdcdc;
+  padding: 8px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.top-strip marquee {
+  color: red;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.top-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.top-controls button,
+.top-controls select {
+  padding: 6px 10px;
+  border: 1px solid #cfcfcf;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.top-controls button:hover,
+.top-controls select:hover {
+  background: #f0f0f0;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header-main {
+  width: 100%;
+  min-height: 120px;
+
+  background: linear-gradient(
+    90deg,
+    #0b7eb3 0%,
+    #1794c9 50%,
+    #3db1dd 100%
+  );
+
+  padding: 20px 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left h1 {
+  color: white;
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.header-left h3 {
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.flag-logo {
+  width: 90px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  width: 100%;
+  background: #e9ecef;
+
+  display: flex;
+  gap: 10px;
+  padding: 12px 20px;
+  flex-wrap: wrap;
+}
+
+.navbar button {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.navbar button:hover {
+  background: #0a58ca;
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 55px;
+  left: 0;
+
+  width: 260px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+
+  z-index: 999;
+}
+
+.dropdown-menu p {
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.dropdown-menu p:hover {
+  background: #f2f2f2;
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 320px 1fr 300px;
+  gap: 20px;
+  padding: 20px;
+  align-items: start;
+}
+
+/* =========================
+   SERVICE PANEL
+========================= */
+
+.service-panel {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.service-panel h2 {
+  background: linear-gradient(90deg, #007b8f, #009fb7);
+
+  color: white;
+  padding: 18px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.service-content {
+  padding: 20px;
+}
+
+.service-type {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+
+  margin-bottom: 20px;
+}
+
+.service-type div {
+  flex: 1;
+  text-align: center;
+
+  background: #f5f7fa;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.service-panel input,
+.service-panel select {
+  width: 100%;
+  padding: 14px 16px;
+
+  border: 1px solid #cfcfcf;
+  border-radius: 10px;
+
+  margin-bottom: 15px;
+
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.service-panel input:focus,
+.service-panel select:focus {
+  border-color: #1794c9;
+  box-shadow: 0 0 0 4px rgba(23, 148, 201, 0.15);
+}
+
+/* =========================
+   CHECKBOX
+========================= */
+
+.checkbox-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  margin-top: 10px;
+  margin-bottom: 20px;
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.checkbox-row input {
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.proceed-btn {
+  width: 100%;
+  border: none;
+
+  padding: 14px;
+
+  background: linear-gradient(
+    90deg,
+    #54b5d1,
+    #3aa3c3
+  );
+
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+
+  border-radius: 12px;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.proceed-btn:hover {
+  opacity: 0.9;
+}
+
+.proceed-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* =========================
+   BANNER
+========================= */
+
+.banner {
+  width: 100%;
+  height: 100%;
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  border-radius: 16px;
+
+  min-height: 500px;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   INDIA MAP
+========================= */
+
+.india-map {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.india-map img {
+  width: 100%;
+  max-width: 250px;
+  object-fit: contain;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+  width: 100%;
+
+  background: #222;
+  color: white;
+
+  text-align: center;
+  padding: 30px 20px;
+
+  margin-top: 20px;
+}
+
+.footer p {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1100px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .india-map img {
+    max-width: 300px;
+  }
+
+  .banner img {
+    min-height: 350px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .top-strip {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-main {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .header-left h1 {
+    font-size: 28px;
+  }
+
+  .header-left h3 {
+    font-size: 16px;
+  }
+
+  .navbar {
+    flex-direction: column;
+  }
+
+  .navbar button {
+    width: 100%;
+  }
+
+  .service-type {
+    flex-direction: column;
+  }
+
+  .banner img {
+    min-height: 250px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+  .main-layout {
+    padding: 10px;
+  }
+
+  .service-panel h2 {
+    font-size: 18px;
+  }
+
+  .proceed-btn {
+    font-size: 16px;
+  }
+
+  .top-controls {
+    flex-wrap: wrap;
+  }
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f2f4f7;
+  color: #222;
+}
+
+/* =========================
+   TOP STRIP
+========================= */
+
+.top-strip {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #dcdcdc;
+  padding: 8px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.top-strip marquee {
+  color: red;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.top-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.top-controls button,
+.top-controls select {
+  padding: 6px 10px;
+  border: 1px solid #cfcfcf;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.top-controls button:hover,
+.top-controls select:hover {
+  background: #f0f0f0;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header-main {
+  width: 100%;
+  min-height: 120px;
+
+  background: linear-gradient(
+    90deg,
+    #0b7eb3 0%,
+    #1794c9 50%,
+    #3db1dd 100%
+  );
+
+  padding: 20px 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left h1 {
+  color: white;
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.header-left h3 {
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.flag-logo {
+  width: 90px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  width: 100%;
+  background: #e9ecef;
+
+  display: flex;
+  gap: 10px;
+  padding: 12px 20px;
+  flex-wrap: wrap;
+}
+
+.navbar button {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.navbar button:hover {
+  background: #0a58ca;
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 55px;
+  left: 0;
+
+  width: 260px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+
+  z-index: 999;
+}
+
+.dropdown-menu p {
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.dropdown-menu p:hover {
+  background: #f2f2f2;
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 320px 1fr 300px;
+  gap: 20px;
+  padding: 20px;
+  align-items: start;
+}
+
+/* =========================
+   SERVICE PANEL
+========================= */
+
+.service-panel {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.service-panel h2 {
+  background: linear-gradient(90deg, #007b8f, #009fb7);
+
+  color: white;
+  padding: 18px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.service-content {
+  padding: 20px;
+}
+
+.service-type {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+
+  margin-bottom: 20px;
+}
+
+.service-type div {
+  flex: 1;
+  text-align: center;
+
+  background: #f5f7fa;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.service-panel input,
+.service-panel select {
+  width: 100%;
+  padding: 14px 16px;
+
+  border: 1px solid #cfcfcf;
+  border-radius: 10px;
+
+  margin-bottom: 15px;
+
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.service-panel input:focus,
+.service-panel select:focus {
+  border-color: #1794c9;
+  box-shadow: 0 0 0 4px rgba(23, 148, 201, 0.15);
+}
+
+/* =========================
+   CHECKBOX
+========================= */
+
+.checkbox-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  margin-top: 10px;
+  margin-bottom: 20px;
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.checkbox-row input {
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.proceed-btn {
+  width: 100%;
+  border: none;
+
+  padding: 14px;
+
+  background: linear-gradient(
+    90deg,
+    #54b5d1,
+    #3aa3c3
+  );
+
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+
+  border-radius: 12px;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.proceed-btn:hover {
+  opacity: 0.9;
+}
+
+.proceed-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* =========================
+   BANNER
+========================= */
+
+.banner {
+  width: 100%;
+  height: 100%;
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  border-radius: 16px;
+
+  min-height: 500px;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   INDIA MAP
+========================= */
+
+.india-map {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.india-map img {
+  width: 100%;
+  max-width: 250px;
+  object-fit: contain;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+  width: 100%;
+
+  background: #222;
+  color: white;
+
+  text-align: center;
+  padding: 30px 20px;
+
+  margin-top: 20px;
+}
+
+.footer p {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1100px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .india-map img {
+    max-width: 300px;
+  }
+
+  .banner img {
+    min-height: 350px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .top-strip {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-main {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .header-left h1 {
+    font-size: 28px;
+  }
+
+  .header-left h3 {
+    font-size: 16px;
+  }
+
+  .navbar {
+    flex-direction: column;
+  }
+
+  .navbar button {
+    width: 100%;
+  }
+
+  .service-type {
+    flex-direction: column;
+  }
+
+  .banner img {
+    min-height: 250px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+  .main-layout {
+    padding: 10px;
+  }
+
+  .service-panel h2 {
+    font-size: 18px;
+  }
+
+  .proceed-btn {
+    font-size: 16px;
+  }
+
+  .top-controls {
+    flex-wrap: wrap;
+  }
+}

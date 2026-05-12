@@ -1,0 +1,90 @@
+.app-shell{
+  min-height:100svh;
+  display:flex;
+  flex-direction:column;
+}
+
+.app-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:16px 20px;
+  border-bottom:1px solid var(--border);
+}
+
+.brand{font-weight:600;color:var(--text-h)}
+
+.lang-toggle{display:flex;align-items:center;gap:10px}
+.label{color:var(--text)}
+
+.lang-toggle button{
+  background:transparent;
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:6px 12px;
+  cursor:pointer;
+  color:var(--text);
+}
+
+.lang-toggle button.active{
+  color:var(--text-h);
+  border-color:var(--accent-border);
+  background:var(--accent-bg);
+}
+
+.app-nav{
+  display:flex;
+  gap:12px;
+  padding:12px 20px;
+  border-bottom:1px solid var(--border);
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.app-nav a{
+  text-decoration:none;
+  color:var(--text-h);
+  border:1px solid var(--border);
+  border-radius:999px;
+  padding:8px 14px;
+}
+
+.banner{padding:28px 20px;border-bottom:1px solid var(--border)}
+.banner-inner{max-width:900px;margin:0 auto}
+.banner h1{margin:0 0 14px}
+
+.banner button.primary{
+  padding:10px 16px;
+  border-radius:10px;
+  border:2px solid var(--accent-border);
+  background:var(--accent-bg);
+  color:var(--text-h);
+  cursor:pointer;
+}
+
+.app-main{flex:1;display:flex;flex-direction:column;gap:0}
+
+.panel{padding:26px 20px;border-bottom:1px solid var(--border)}
+.panel h2{margin-top:0}
+
+.cards{display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:14px;margin-top:18px}
+.card{border:1px solid var(--border);border-radius:16px;padding:14px;background:rgba(255,255,255,0.02)}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{margin:0;color:var(--text)}
+
+@media (max-width: 900px){
+  .cards{grid-template-columns:1fr}
+}
+
+.muted{color:var(--text)}
+.map-wrap{display:grid;grid-template-columns:1fr 320px;gap:16px;align-items:start;margin-top:18px}
+.map-img img{max-width:100%;height:auto;border:1px solid var(--border);border-radius:16px;background:var(--bg)}
+.state-list{display:flex;flex-direction:column;gap:10px}
+.state-btn{width:100%;text-align:left;border:1px solid var(--border);background:transparent;border-radius:12px;padding:10px 12px;cursor:pointer;color:var(--text-h)}
+.state-btn.active{border-color:var(--accent-border);background:var(--accent-bg)}
+.state-name{font-weight:600}
+.state-meta{color:var(--text);font-size:14px;margin-top:2px}
+.selected{border-left:3px solid var(--accent-border);padding-left:10px}
+
+.app-footer{padding:18px 20px;border-top:1px solid var(--border);text-align:center}
+
